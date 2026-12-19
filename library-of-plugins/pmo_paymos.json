@@ -1,0 +1,20 @@
+{
+  "name": "pmo_paymos",
+  "repositories": [
+    {
+      "repoType": "homepage",
+      "repoUrl": "https://paymos.io/docs/overview"
+    },
+    {
+      "repoType": "github",
+      "repoUrl": "https://github.com/Paymos-labs/textpattern-paymos"
+    }
+  ],
+  "stable": {
+    "version": "1.0.0",
+    "datePublished": "2026-12-19",
+    "downloadUrlTxt": "https://github.com/Paymos-labs/textpattern-paymos/releases/download/v1.0.0/pmo_paymos.txt",
+    "downloadUrlPhp": "https://github.com/Paymos-labs/textpattern-paymos/archive/refs/tags/v1.0.0.zip",
+    "phpHasManifest": 1
+  }
+}
